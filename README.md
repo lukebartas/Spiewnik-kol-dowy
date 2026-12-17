@@ -1,2 +1,2 @@
-# Spiewnik-kol-dowy
+# Spiewnik-koledowy
 Spiewnik-kolędowy
